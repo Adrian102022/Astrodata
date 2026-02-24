@@ -1,6 +1,6 @@
 import { GoogleGenAI, ThinkingLevel, Modality } from "@google/genai";
 
-const getAI = () => new GoogleGenAI({ apiKey: process.env.GEMINI_API_KEY });
+const getAI = () => new GoogleGenAI({ apiKey: process.meta.env.GEMINI_API_KEY });
 
 export const searchAstronomicalObject = async (query: string, isExpert: boolean) => {
   const ai = getAI();

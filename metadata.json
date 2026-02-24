@@ -1,0 +1,5 @@
+{
+  "name": "AstroData Hub",
+  "description": "An interactive astronomical database for both the public and professionals, featuring simple and expert modes, generative tools, and real-time data.",
+  "requestFramePermissions": ["geolocation"]
+}
